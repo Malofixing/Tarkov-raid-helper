@@ -32,6 +32,7 @@ No install, no account, no server. Your data stays in your browser unless you ex
 - **Collector / Kappa** — rare items owned vs still missing
 - **Raid plan** — map, goal, loadout, needs, copyable checklist
 - **Profiles** — PvP, PvE and seasonal modes, level and notes
+- **Armor & ammo tiers** — T2/T3/T4 planning snapshot, penetration rule of thumb, examples to verify per patch: [docs/ammo-armor-tiers.md](docs/ammo-armor-tiers.md)
 - **Import / export JSON** — back up or move your PMC profile
 
 ## Safety
@@ -56,9 +57,9 @@ Issues and pull requests welcome: missing task flow, hideout items, translations
 
 ## Also searched as
 
-Players usually search with the English game terms, even outside English-speaking communities: Tarkov quest tracker · EFT task tracker · hideout tracker · Kappa tracker · Collector items · FIR items · FiR checklist · Found in Raid items · quest items to keep · hideout items · raid planner · loadout planner · PMC tracker · Scav runs · wipe tracker · flea market / flea · trader loyalty / LL · barter items · keys to keep.
+Players usually search with the English game terms, even outside English-speaking communities: Tarkov quest tracker · EFT task tracker · hideout tracker · Kappa tracker · Collector items · FIR items · FiR checklist · Found in Raid items · quest items to keep · hideout items · raid planner · loadout planner · PMC tracker · Scav runs · wipe tracker · flea market / flea · trader loyalty / LL · barter items · keys to keep · ammo chart · best ammo · ammo tier list · penetration chart · armor class 2 3 4 · T2 T3 T4 armor · budget build · meta build · weapon build · recoil ergo · loot guide · money guide · quest order · hideout priority · boss spawn · extract guide · prestige tracker · New Beginning.
 
-French/German players commonly keep those same terms — FIR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav — rather than literal translations. Russian players also use the in-game Russian terms: трекер заданий Тарков · задания торговцев · трекер убежища · убежище · найдено в рейде · FiR · Коллекционер · Каппа · барахолка · ЧВК · Дикий · вайп.
+French/German players commonly keep those same terms — FIR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav — rather than literal translations. Russian players also use the in-game Russian terms: трекер заданий Тарков · задания торговцев · трекер убежища · убежище · найдено в рейде · FiR · Коллекционер · Каппа · барахолка · ЧВК · Дикий · вайп · таблица патронов · лучшие патроны · броня класс 2 3 4 · пробитие · тир лист · сборка оружия · бюджетная сборка · лут · заработок · порядок квестов · приоритет убежища · спавн босса · выходы · престиж.
 
 ## License
 
