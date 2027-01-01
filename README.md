@@ -3,12 +3,12 @@
 **English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Runs locally](https://img.shields.io/badge/runs-locally-brightgreen)](#quick-start)
 [![No account](https://img.shields.io/badge/account-not%20required-brightgreen)](#quick-start)
-[![No overlay](https://img.shields.io/badge/overlay-none-lightgrey)](#safety)
 
-**Escape from Tarkov quest tracker, hideout tracker, Kappa item tracker and raid planner — local, no account, no overlay.**
+**Know what to bring, what to keep, and why you are going in — before the raid starts.**
 
-Download it, open `index.html`, and plan your next raid before you press **Ready**: active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist.
+Download it, open `index.html`, and you get the full interface in your browser: PMC profile, active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist before you hit **Ready**.
 
 Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
@@ -35,7 +35,7 @@ No install, no account, no server. Your data stays in your browser unless you ex
 
 ## Safety
 
-Not a cheat tool: no overlay, no memory reading, no injection, no radar/ESP, no automatic reading of game logs or Battlestate folders, no login. Progress is manual or imported from a JSON file you choose.
+This is a separate browser page with its own interface. It is not an in-game overlay drawn over Tarkov, and it is not a cheat tool: no memory reading, no injection, no radar/ESP, no automatic reading of game logs or Battlestate folders, no login. Progress is manual or imported from a JSON file you choose.
 
 ## Data
 

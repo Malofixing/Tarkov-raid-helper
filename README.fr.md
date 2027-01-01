@@ -2,9 +2,9 @@
 
 [English](README.md) · **Français** · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-**Suivi de quêtes, planque, objets Kappa et préparation de raid pour Escape from Tarkov — local, sans compte, sans overlay.**
+**Savoir quoi emmener, quoi garder, et pourquoi tu pars en raid — avant de lancer.**
 
-Télécharge le ZIP, ouvre `index.html`, prépare ton raid avant **Ready** : tâches actives, objets trouvés en raid à garder, planque, Collector/Kappa, clés, loadout et objectif de carte.
+Télécharge le ZIP, ouvre `index.html`, et tu as l’interface complète dans ton navigateur : profil PMC, tâches actives, objets trouvés en raid à garder, planque, Collector/Kappa, clés, équipement et objectif de carte avant **Ready**.
 
 Projet fan par **Malofixing**. Non affilié à Battlestate Games.
 
@@ -16,6 +16,6 @@ Aucune installation, aucun compte, aucun serveur. Données locales navigateur.
 
 ## Sécurité
 
-Pas un outil de triche : pas d'overlay, pas de lecture mémoire, pas d'injection, pas de radar/ESP, pas de lecture automatique des logs ou dossiers Battlestate, pas de connexion. Saisie manuelle ou import JSON choisi.
+C’est une page navigateur séparée, avec sa propre interface. Pas un overlay affiché par-dessus Tarkov, pas un outil de triche : pas de lecture mémoire, pas d’injection, pas de radar/ESP, pas de lecture automatique des logs ou dossiers Battlestate, pas de connexion. Saisie manuelle ou import JSON choisi.
 
 Détails et sources dans [docs/](docs/). Licence MIT, noms Escape from Tarkov à Battlestate Games.

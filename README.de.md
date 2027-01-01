@@ -2,12 +2,12 @@
 
 [English](README.md) · [Français](README.fr.md) · **Deutsch** · [Русский](README.ru.md)
 
-**Escape from Tarkov Quest-Tracker, Hideout-Tracker, Kappa-Item-Tracker und Raid-Planer — lokal, kein Konto, kein Overlay.**
+**Wissen, was du mitnimmst, was du behältst und warum du in den Raid gehst — bevor er startet.**
 
-ZIP herunterladen, `index.html` öffnen, Raid vor **Ready** planen: aktive Aufgaben, im Raid gefundene Items, Hideout, Collector/Kappa, Schlüssel, Loadout und Kartenziele.
+ZIP herunterladen, `index.html` öffnen, und du hast die komplette Oberfläche im Browser: PMC-Profil, aktive Aufgaben, im Raid gefundene Items, Hideout, Collector/Kappa, Schlüssel, Ausrüstung und Kartenziele vor **Ready**.
 
 Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
 
 Kein Install, kein Konto, kein Server. Daten bleiben im Browser, Export als JSON möglich.
 
-Kein Cheat: kein Overlay, kein Speicherlesen, keine Injektion, kein Radar/ESP, kein automatisches Lesen von Logs oder Battlestate-Ordnern. Details in [docs/](docs/). MIT-Lizenz.
+Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overlay über Tarkov, kein Cheat: kein Speicherlesen, keine Injektion, kein Radar/ESP, kein automatisches Lesen von Logs oder Battlestate-Ordnern. Details in [docs/](docs/). MIT-Lizenz.
