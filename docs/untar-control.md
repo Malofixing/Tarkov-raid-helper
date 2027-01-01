@@ -16,5 +16,3 @@ Side: Undesirable Elements (Winter Drops), Reshaping the Market (community fuel 
 ## Names only, objectives not confirmed at check date
 Radio Silence, Crisis of Confidence, Field Tribunal, Damage Control. Seasonal cases unlock behind these names; do not invent objectives.
 
-## Weekly wiki check
-For now: manual check once or twice, compare wiki task list + patch notes, update this file + app data, commit with date/source. Move to weekly, then daily around new seasons, only if real users rely on it. Never auto-scrape Battlestate accounts, logs or game files.
