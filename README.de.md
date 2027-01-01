@@ -13,3 +13,7 @@ Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
 Kein Install, kein Konto, kein Server. Daten bleiben im Browser, Export als JSON möglich.
 
 Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overlay über Tarkov, kein Cheat: kein Speicherlesen, keine Injektion, kein Radar/ESP, kein automatisches Lesen von Logs oder Battlestate-Ordnern. Details in [docs/](docs/). MIT-Lizenz.
+
+## Auch gesucht als
+
+Spieler nutzen meist die englischen Spielbegriffe: Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys.
