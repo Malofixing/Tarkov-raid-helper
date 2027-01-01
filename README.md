@@ -39,7 +39,7 @@ This is a separate browser page with its own interface. It is not an in-game ove
 
 ## Data
 
-UNTAR Control tasks checked 2027-01-01. Details, sources and update notes live in [docs/](docs/), so this page stays short: [UNTAR Control](docs/untar-control.md) · [translation glossary](docs/translation-glossary.md) · [update check](docs/weekly-wiki-check.md) · [GitHub settings](docs/github-settings.md)
+UNTAR Control tasks checked 2027-01-01. Details, sources and update notes live in [docs/](docs/), so this page stays short: [UNTAR Control](docs/untar-control.md) · [translation glossary](docs/translation-glossary.md) · [update check](docs/weekly-wiki-check.md)
 
 ## Roadmap
 
