@@ -2,9 +2,9 @@
 
 Last reviewed 2027-01-01. Checked 2027-01-01 against public ammo charts. Ammo and armor values change with patches, so treat this as a planning snapshot, not live game data. Verify in game / wiki before a high-value raid.
 
-Players search this as: Tarkov ammo chart, best ammo, ammo tier list, penetration chart, armor class, class 2 / class 3 / class 4 armor, T2 T3 T4, budget build, meta build, weapon build, recoil / ergo, loot guide, money guide, quest order, hideout priority, boss spawn, extract guide.
+Also searched as: Tarkov ammo chart, best ammo, ammo tier list, penetration chart, armor class, class 2 / class 3 / class 4 armor, T2 T3 T4, budget build, meta build, weapon build, recoil / ergo, loot guide, money guide, quest order, hideout priority, boss spawn, extract guide.
 
-Russian search terms: таблица патронов Тарков, лучшие патроны, броня класс 2 3 4, пробитие, тир лист патронов, сборка оружия, бюджетная сборка, лут, заработок, порядок квестов, приоритет убежища, спавн босса, выходы.
+таблица патронов Тарков, лучшие патроны, броня класс 2 3 4, пробитие, тир лист патронов, сборка оружия, бюджетная сборка, лут, заработок, порядок квестов, приоритет убежища, спавн босса, выходы.
 
 ## Rule of thumb
 

@@ -1,1 +1,22 @@
-{"name":"Malo","level":1,"mode":"season-untar","language":"fr","questsDone":[],"hideout":{},"loadouts":[]}
+{
+  "version": 2,
+  "lang": "en",
+  "mode": "season",
+  "profiles": {
+    "pve": {},
+    "pvp": {},
+    "season": {
+      "name": "Sample PMC",
+      "level": 12,
+      "prestige": 0,
+      "map": "Customs",
+      "goal": "Lay the Cable",
+      "loadout": "Class 4 rig, 5.56 M855A1",
+      "needs": "UNTAR radio",
+      "seasonTasks": { "Peace Begins with Me": true },
+      "ownTasks": [{ "title": "Keep electronics for the stashes", "done": false }],
+      "hideout": { "Generator": 1, "Stash": 1 },
+      "collector": { "Antique axe": true }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Translation glossary / Glossaire / Glossar / Глоссарий
 
-Terms follow Escape from Tarkov Wiki / in-game wording. Proper names (traders, maps, task names, UNTAR, Kappa, Collector) stay in English unless the game localizes them. Do not machine-translate task names from French.
+Terms follow Escape from Tarkov Wiki / in-game wording. Proper names (traders, maps, task names, UNTAR, Kappa, Collector) stay in English unless the game localizes them. Do not machine-translate task names.
 
 | EN (wiki) | FR | DE | RU |
 |---|---|---|---|
@@ -25,6 +25,6 @@ Terms follow Escape from Tarkov Wiki / in-game wording. Proper names (traders, m
 | Armor class (T2/T3/T4) | Classe d’armure (T2/T3/T4) | Rüstungsklasse (T2/T3/T4) | Класс брони (T2/T3/T4) |
 | Penetration | Pénétration | Durchschlag | Пробитие |
 
-Player terms stay as players write them in search and chat: FIR/FiR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav, prestige. Keyword lists are lists only, without commentary.
+Player terms stay as players write them in search and chat: FIR/FiR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav, prestige.
 
 Sources checked 2027-01-01: Escape from Tarkov Wiki terminology via community guides, patch 1.4.0.1. Russian wording reviewed against in-game terms (задания, убежище, барахолка, ЧВК, Дикий), not literal French translation.

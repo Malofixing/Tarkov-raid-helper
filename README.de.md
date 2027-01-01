@@ -16,7 +16,7 @@ Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overla
 
 Aufgaben, Hideout, FIR-/Quest-/Barter-Items und Schlüssel, Collector/Kappa, Raid-Plan, PvP-/PvE-/Season-Profile, Level und Prestige, JSON-Import/Export. Seasons allgemein: die aktuelle Season ist Badge und Datenseite, nicht der Mittelpunkt.
 
-Details in [docs/](docs/): [aktuelle Season](docs/untar-control.md) · [Rüstung/Munition](docs/ammo-armor-tiers.md) · [Roadmap](docs/ROADMAP.md). Doku geprüft 2027-01-01. MIT-Lizenz.
+Details in [docs/](docs/): [aktuelle Season](docs/untar-control.md) · [Rüstung/Munition](docs/ammo-armor-tiers.md) · [Roadmap](docs/ROADMAP.md). Doku geprüft 2027-01-02. MIT-Lizenz.
 
 ## Auch gesucht als
 

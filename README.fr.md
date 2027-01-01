@@ -22,9 +22,9 @@ C’est une page navigateur séparée, avec sa propre interface. Pas un overlay 
 
 ## Ce que ça suit
 
-Tâches, planque, objets FIR / quête / troc / clés, Collector/Kappa, plan de raid, profils PvP/PvE/saison, niveau et prestige, import/export JSON. Saisons au global : la saison actuelle est un badge et une page de données, pas le centre de l’outil.
+Tâches, niveaux de la planque, objets FIR / quête / troc / clés, Collector/Kappa (44 objets), plan de raid, progressions PvE/PvP/saison séparées, niveau et prestige, import/export JSON. Saisons au global : la saison actuelle est un badge et une page de données, pas le centre de l’outil.
 
-Détails et sources dans [docs/](docs/) : [saison actuelle](docs/untar-control.md) · [armures/balles](docs/ammo-armor-tiers.md) · [roadmap](docs/ROADMAP.md). Doc relue le 2027-01-01. Licence MIT, noms Escape from Tarkov à Battlestate Games.
+Détails et sources dans [docs/](docs/) : [saison actuelle](docs/untar-control.md) · [armures/balles](docs/ammo-armor-tiers.md) · [roadmap](docs/ROADMAP.md). Doc relue le 2027-01-02. Licence MIT, noms Escape from Tarkov à Battlestate Games.
 
 ## Recherché aussi comme
 
