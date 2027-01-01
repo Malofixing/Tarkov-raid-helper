@@ -4,9 +4,9 @@
 
 [![Saison actuelle](https://img.shields.io/badge/saison%20actuelle-UNTAR%20Control-blue)](docs/untar-control.md)
 
-**Savoir quoi emmener, quoi garder, et pourquoi tu pars en raid — avant de lancer.**
+**Tu connais ce moment où tu vends un item, et cinq minutes après tu réalises qu'il servait pour ta prochaine quête ? Moi, trop souvent.**
 
-Télécharge le ZIP, ouvre `index.html`, et tu as l’interface complète dans ton navigateur : profil PMC (niveau + prestige P1–P6), tâches actives, objets trouvés en raid à garder, planque, Collector/Kappa, clés, équipement et objectif de carte avant **Ready**. Pensé pour les wipes et les saisons/événements au global, chaque nouvelle saison s’ajoute sans changer ta façon de préparer.
+C'est pour ça que j'ai fait cette page : tu y coches tes quêtes en cours, ce qu'il faut garder pour la planque et le Collector/Kappa, tes clés et ton équipement, et tu pars en raid avec un plan clair au lieu d'y aller au feeling. Tu télécharges le ZIP, tu ouvres `index.html`, c'est tout — pas de compte, pas d'installation, et ça te suit wipe après wipe, saison après saison.
 
 Projet fan par **Malofixing**. Non affilié à Battlestate Games.
 

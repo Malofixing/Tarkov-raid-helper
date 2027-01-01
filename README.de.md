@@ -4,9 +4,9 @@
 
 [![Aktuelle Season](https://img.shields.io/badge/aktuelle%20Season-UNTAR%20Control-blue)](docs/untar-control.md)
 
-**Wissen, was du mitnimmst, was du behältst und warum du in den Raid gehst — bevor er startet.**
+**Der Klassiker: Item verkauft, und die nächste Quest braucht genau dieses Teil. Genau dafür gibt es dieses Tool.**
 
-ZIP herunterladen, `index.html` öffnen, und du hast die komplette Oberfläche im Browser: PMC-Profil (Level + Prestige P1–P6), aktive Aufgaben, im Raid gefundene Items, Hideout, Collector/Kappa, Schlüssel, Ausrüstung und Kartenziele vor **Ready**. Für Wipes und Seasons/Events allgemein gebaut, jede neue Season lässt sich ergänzen.
+Eine Seite im Browser, auf der du vor dem Raid kurz durchgehst, was ansteht: deine aktiven Aufgaben, was fürs Hideout und für Collector/Kappa liegen bleiben muss, welche Schlüssel mitkommen und was dein Ziel auf der Map ist. ZIP laden, `index.html` öffnen, fertig — kein Konto, keine Installation, und nach jedem Wipe fängst du einfach wieder von vorne an.
 
 Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
 

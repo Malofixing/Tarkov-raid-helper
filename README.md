@@ -7,9 +7,9 @@
 [![No account](https://img.shields.io/badge/account-not%20required-brightgreen)](#quick-start)
 [![Current season](https://img.shields.io/badge/current%20season-UNTAR%20Control-blue)](docs/untar-control.md)
 
-**Know what to bring, what to keep, and why you are going in — before the raid starts.**
+**I kept selling the one FIR item I needed for the next task. This is the page I open so that stops happening.**
 
-Download it, open `index.html`, and you get the full interface in your browser: PMC profile, active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist before you hit **Ready**. Built for regular wipes and seasonal events alike, so each new season can be added without changing how you plan.
+One local checklist before you hit **Ready**: your PMC level and prestige, the tasks you're actually on, what to keep for the hideout and Collector/Kappa, the keys worth bringing, and a raid plan you can copy. Download the ZIP, open `index.html`, done — no account, no install, and it works the same after a wipe or when a new season drops.
 
 Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
