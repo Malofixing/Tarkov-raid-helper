@@ -1,38 +1,72 @@
 # Tarkov Raid Helper
 
-Outil personnel, non affilié à Battlestate Games, pour suivre son personnage **hors Escape from Tarkov** et préparer ses raids proprement.
+**English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-Version Kai : courte, logique, sans filler.
+A small, local **Escape from Tarkov quest tracker, hideout tracker and raid planner** for following your PMC outside the game and preparing raids with a clear plan.
 
-## But réaliste
-- Suivre niveau, faction, mode PvP/PvE/saison, quêtes faites/en cours, planque, déblocages, loadouts.
-- Préparer un raid par map : quêtes actives, items à emmener/trouver/garder, besoins planque, risques, sortie.
-- Fonctionner hors Muse, sur PC, depuis GitHub : ouvrir `index.html` dans un navigateur, ou publier avec GitHub Pages.
-- Langues interface : français, English, Deutsch, Русский.
-- Mises à jour saison : UNTAR Control, saison 2 commencée le 26 décembre 2026, fin annoncée 30 juin 2027 selon wiki officiel à revérifier à chaque patch.
+No account. No overlay. No reading your game files. You enter what matters, the tool keeps it organised in your browser, and you can export/import your profile as JSON.
 
-## Ce que ce n'est pas
-- Pas d'overlay par-dessus Tarkov type Blitz/DPM.
-- Pas de lecture mémoire, injection, hook, position, loot caché, joueurs, IA.
-- Pas de lecture automatique des logs/fichiers du jeu par défaut : les règles Battlestate peuvent interdire la récupération d'informations stockées par le jeu/launcher sans permission. Donc saisie manuelle et import/export JSON choisi par l'utilisateur.
-- Pas affilié à Battlestate Games. Données à vérifier en jeu, wiki officiel et tarkov.dev.
+> Personal fan project. Not affiliated with Battlestate Games. Always check quests, items and seasonal rules in game and on official/community sources, because patches change things.
 
-## Utilisation PC
-1. Télécharger le dépôt GitHub, Code > Download ZIP, décompresser.
-2. Ouvrir `index.html`.
-3. Choisir langue, remplir profil, cocher quêtes/planque, préparer raid.
-4. Exporter le profil JSON pour sauvegarde/transfert. Importer sur autre PC.
+## Why use it?
 
-Données locales navigateur, aucun compte, aucun envoi serveur par l'outil.
+Tarkov is easy to lose track of: three traders want items on different maps, your hideout needs one more FIR component, a Collector/Kappa item is sitting in your stash, and you queue into a raid without the key, marker or quest item you needed.
 
-## Données et pistes
-- tarkov.dev API communautaire : items, quêtes, planque, prix, langues dont en/de/ru/fr.
-- Import TarkovTracker par token personnel : piste future, seulement si l'utilisateur le choisit.
-- Cartes vectorielles annotées : garder les cartes refaites, ne pas retélécharger au hasard.
-- Prix/balles/armures : afficher date de relevé, saison, source.
+Tarkov Raid Helper is built for that moment before you press **Ready**:
 
-## État
-Prototype utilisable local. Données d'exemple limitées, à brancher ensuite sur tarkov.dev avec cache local et date de mise à jour.
+- **Quests:** track active, completed and upcoming tasks, what to bring, what to find, and which map is worth running next.
+- **Hideout:** follow station upgrades and the items still missing, instead of checking every module again after each raid.
+- **Items and needs:** keep a practical list of quest items, hideout items, barter items, keys and **Found in Raid** items to keep, sell or hand in.
+- **Collector / Kappa:** note the rare items you already have and the ones still missing, so you do not sell a future Kappa item by mistake.
+- **Loadout:** write down the kit you plan to run — weapon, armour, rig, backpack, meds, ammo, keys and quest items — before you spend roubles.
+- **Raid plan:** pick a map, list your objectives in order, note extracts and risks, then go in with one job instead of five half-remembered ones.
+- **Profile:** level, faction, PvP/PvE/seasonal mode and progress notes in one place, outside Tarkov.
+
+It is meant for normal players, returning players after a wipe, and anyone who plays in short sessions and wants to know: *what should I do next raid, and what must I not forget?*
+
+## Quick start on PC
+
+1. On GitHub, click **Code → Download ZIP**.
+2. Unzip the folder anywhere on your PC.
+3. Open `index.html` in your browser.
+4. Choose your language: English, Français, Deutsch or Русский.
+5. Fill in your profile, tick quests/hideout progress, add your item needs and prepare your next raid.
+6. Use **Export JSON** to back up or move your profile to another PC, then **Import JSON** to restore it.
+
+Your data stays in your browser local storage unless you export it yourself. The tool does not send your profile to a server.
+
+## What it does not do
+
+This is deliberately **not** an overlay and not a cheat tool:
+
+- No overlay on top of Escape from Tarkov.
+- No memory reading, injection, hooks, radar, loot ESP, player positions or hidden information.
+- No automatic reading of game logs, launcher files or Battlestate folders by default.
+- No account login and no Battlestate credentials.
+
+Progress is entered manually or imported from a JSON file you choose. That keeps the tool simple, portable and realistic to use on a second screen, laptop or phone browser next to your PC.
+
+## Seasonal and patch notes
+
+Tarkov changes by wipe, patch and season. Seasonal modes such as UNTAR Control can change objectives and progression, so treat dates and quest details as things to re-check after updates.
+
+Planned data improvements include community data from tarkov.dev where appropriate, with language support and a visible update date/source for items, quests, hideout needs, ammo and prices. Until then, the tracker is a structured notebook for your PMC, not a replacement for the wiki.
+
+## Good fit if you...
+
+- forget quest items, keys or markers before a raid;
+- keep FIR items “just in case” and no longer know why;
+- are pushing hideout upgrades, trader quests, Collector or Kappa;
+- play PvE, PvP or seasonal and want separate, clear objectives;
+- want a lightweight raid planner you can open locally without installing a big app;
+- share checklists with friends or a Discord squad before running Customs, Woods, Shoreline, Reserve, Lighthouse, Streets or Ground Zero.
+
+## Project status
+
+Usable local prototype. The interface and profile export/import are in place; quest/item data is still limited and meant to grow carefully, with sources and update dates, rather than pretending to be complete.
+
+Feedback and ideas are welcome through GitHub Issues: missing quest flow, hideout item list, language wording, raid-planning checklist, or a simpler way to track Kappa items.
 
 ## Licence
-MIT pour le code de ce dépôt. Escape from Tarkov et noms du jeu appartiennent à Battlestate Games.
+
+MIT for the code in this repository. Escape from Tarkov, PMC, hideout, trader and item names belong to Battlestate Games.
