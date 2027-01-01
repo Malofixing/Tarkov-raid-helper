@@ -2,41 +2,32 @@
 
 [English](README.md) · **Français** · [Deutsch](README.de.md) · [Русский](README.ru.md)
 
-Petit outil local pour suivre ton PMC **hors Escape from Tarkov** : quêtes, planque, objets à garder, besoins Found in Raid, Collector/Kappa, loadout et préparation de raid.
+Petit outil local **Escape from Tarkov** : suivi de quêtes, planque et préparation de raid, pour suivre ton PMC hors du jeu et partir avec un plan clair.
 
-Pas de compte, pas d’overlay, pas de lecture des fichiers du jeu. Tu saisis ce qui compte, l’outil le garde dans ton navigateur, avec export/import JSON.
+Sans compte, sans overlay, sans lecture des fichiers du jeu. Tu saisis ce qui compte, l’outil l’organise dans ton navigateur, export/import JSON de ton profil.
 
-> Projet personnel de fan, non affilié à Battlestate Games. Vérifie toujours quêtes, objets et règles de saison en jeu et sur les sources officielles/communautaires.
+> Projet fan personnel de **Malofixing**, sans affiliation avec Battlestate Games. Vérifie toujours quêtes, objets et règles de saison en jeu et sur les sources officielles/communautaires, les patchs changent les choses.
 
 ## À quoi ça sert ?
 
-Éviter de partir en raid sans la clé, le marqueur ou l’objet de quête, vendre un objet Kappa par erreur, ou rouvrir toute la planque pour savoir ce qui manque.
+Avant de cliquer **Ready** : quêtes actives/terminées/à venir, objets à emmener ou trouver, modules de planque et composants manquants, objets FIR à garder/vendre/rendre, Collector/Kappa déjà possédés ou manquants, loadout prévu, plan de raid par map avec objectifs, extractions et risques, profil niveau/faction/PvP/PvE/saison.
 
-- Quêtes actives, terminées et à venir, par map.
-- Planque : modules, améliorations et objets manquants.
-- Objets : quête, planque, troc, clés, FIR à garder ou rendre.
-- Collector/Kappa : déjà obtenus et encore manquants.
-- Loadout : arme, armure, rig, sac, soins, munitions, clés.
-- Plan de raid : objectifs dans l’ordre, extractions, risques.
+Utile après un wipe, en sessions courtes, ou quand tu gardes des objets FIR « au cas où » sans savoir pourquoi.
 
-## Utilisation PC
+## Démarrage sur PC
 
-1. GitHub : **Code → Download ZIP**.
-2. Décompresse le dossier.
-3. Ouvre `index.html` dans ton navigateur.
-4. Choisis la langue, remplis ton profil, prépare ton raid.
-5. Exporte le JSON pour sauvegarde ou transfert.
+GitHub **Code → Download ZIP**, dézippe, ouvre `index.html`, choisis English/Français/Deutsch/Русский, remplis profil, quêtes, planque, besoins et prochain raid. **Export JSON** sauvegarde ou déplace ton profil, **Import JSON** le restaure. Données locales navigateur, aucun envoi serveur.
 
-Données locales navigateur, aucun envoi serveur par l’outil.
+## Limites
 
-## Ce que ce n’est pas
+Pas d’overlay, pas de lecture mémoire, injection, radar, ESP, positions, logs ou dossiers Battlestate par défaut, aucun identifiant de compte. Saisie manuelle ou import JSON choisi par toi : simple, portable, utilisable sur second écran, portable ou téléphone à côté du PC.
 
-Pas d’overlay, pas de lecture mémoire, pas d’injection, pas de radar/loot caché, pas de lecture automatique des logs ou dossiers Battlestate. Saisie manuelle ou import JSON choisi par toi.
+Les saisons comme UNTAR Control changent objectifs et progression : revérifie après chaque mise à jour. Prototype local utilisable, données quêtes/objets encore limitées, à étoffer avec sources et dates plutôt que prétendre être complet.
 
-## État
+## Auteur et réutilisation
 
-Prototype local utilisable. Données encore limitées, à étoffer avec sources et dates de mise à jour, notamment tarkov.dev si pertinent.
+Créé par **Malofixing** (Jules) comme outil autonome pour les joueurs Escape from Tarkov. Tu peux l’utiliser, le forker et l’améliorer pour tes raids, ton équipe ou ton Discord sous licence MIT ci-dessous. Garde l’avis de copyright et de licence ; un crédit/lien vers le dépôt d’origine est apprécié.
 
 ## Licence
 
-MIT pour le code. Escape from Tarkov et les noms du jeu appartiennent à Battlestate Games.
+MIT pour le code de ce dépôt. Escape from Tarkov et les noms du jeu appartiennent à Battlestate Games.

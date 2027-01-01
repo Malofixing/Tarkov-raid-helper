@@ -6,7 +6,7 @@ A small, local **Escape from Tarkov quest tracker, hideout tracker and raid plan
 
 No account. No overlay. No reading your game files. You enter what matters, the tool keeps it organised in your browser, and you can export/import your profile as JSON.
 
-> Personal fan project. Not affiliated with Battlestate Games. Always check quests, items and seasonal rules in game and on official/community sources, because patches change things.
+> Personal fan project by **Malofixing**. Not affiliated with Battlestate Games. Always check quests, items and seasonal rules in game and on official/community sources, because patches change things.
 
 ## Why use it?
 
@@ -66,6 +66,12 @@ Planned data improvements include community data from tarkov.dev where appropria
 Usable local prototype. The interface and profile export/import are in place; quest/item data is still limited and meant to grow carefully, with sources and update dates, rather than pretending to be complete.
 
 Feedback and ideas are welcome through GitHub Issues: missing quest flow, hideout item list, language wording, raid-planning checklist, or a simpler way to track Kappa items.
+
+## Author and reuse
+
+Created by **Malofixing** (Jules) as a standalone tool for Escape from Tarkov players.
+
+You can use it, fork it and improve it for your own raids, squad or Discord under the MIT licence below. Please keep the copyright and licence notice, and a credit/link back to the original repository is appreciated so players can find the source version.
 
 ## Licence
 
