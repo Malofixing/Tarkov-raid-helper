@@ -4,9 +4,9 @@
 
 [![Aktuelle Season](https://img.shields.io/badge/aktuelle%20Season-UNTAR%20Control-blue)](docs/untar-control.md)
 
-Tarkov Raid Helper ist eine lokale Webseite, mit der du deine Escape-from-Tarkov-Raids organisierst, bevor du ins Spiel gehst. Du trägst die Angaben zu deinem Charakter ein — PvP-, PvE- oder Season-Profil, Level und Prestige — und behältst aktive Aufgaben, Hideout-Ausbau, Collector-/Kappa-Items, Schlüssel, Loadout und dein Ziel auf der Map an einem Ort im Blick.
+Tarkov Raid Helper ist eine lokale Webseite zur Vorbereitung von Escape-from-Tarkov-Raids vor dem Einstieg ins Spiel. Charakterangaben — PvP-, PvE- oder Season-Profil, Level und Prestige — stehen dort neben aktiven Aufgaben, Hideout-Ausbau, Collector-/Kappa-Items, Schlüsseln, Loadout und dem Ziel für die nächste Map.
 
-Lade die ZIP-Datei herunter und öffne `index.html` im Browser. Es gibt kein Konto und nichts zu installieren; deine Daten bleiben im Browser, außer du exportierst sie als JSON.
+Die ZIP-Datei enthält eine direkt zu öffnende `index.html`. Konto und Installation sind nicht nötig; die Daten bleiben im Browser, außer bei einem JSON-Export.
 
 Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
 
