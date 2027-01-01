@@ -71,3 +71,6 @@ Fork it, improve it for your squad or Discord, keep the MIT copyright notice, cr
 ## License
 
 MIT. Escape from Tarkov names belong to Battlestate Games.
+## Translations & UNTAR data
+
+Wording follows Escape from Tarkov Wiki terms (task, trader, Loyalty Level, hideout, Found in raid, flea market, PMC/Scav). See [translation glossary](docs/translation-glossary.md). UNTAR Control Season 2 tasks checked 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Manual wiki check for now, weekly/daily only if users/seasons need it: [docs/weekly-wiki-check.md](docs/weekly-wiki-check.md).

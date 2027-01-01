@@ -31,3 +31,6 @@ Erstellt von **Malofixing** (Jules) als eigenständiges Tool für Escape from Ta
 ## Lizenz
 
 MIT für den Code in diesem Repository. Escape from Tarkov und Spielnamen gehören Battlestate Games.
+## Übersetzungen & UNTAR-Daten
+
+Begriffe nach Escape from Tarkov Wiki (Aufgabe, Händler, Treuestufe, Hideout, Im Raid gefunden, Flohmarkt). Siehe [Glossar](docs/translation-glossary.md). UNTAR Control Season 2 geprüft 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Wiki-Check vorerst manuell, wöchentlich/täglich nur bei Nutzern/Saisons.

@@ -31,3 +31,6 @@ GitHub **Code → Download ZIP**, распаковать, открыть `index.
 ## Лицензия
 
 MIT для кода в этом репозитории. Escape from Tarkov и названия игры принадлежат Battlestate Games.
+## Переводы и данные UNTAR
+
+Термины по вики Escape from Tarkov (задание, торговец, уровень лояльности, убежище, найдено в рейде, барахолка, ЧВК, Дикий). См. [глоссарий](docs/translation-glossary.md). Задания UNTAR Control, сезон 2, проверено 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Проверка вики пока вручную, еженедельно/ежедневно только при пользователях/сезонах.

@@ -31,3 +31,6 @@ Créé par **Malofixing** (Jules) comme outil autonome pour les joueurs Escape f
 ## Licence
 
 MIT pour le code de ce dépôt. Escape from Tarkov et les noms du jeu appartiennent à Battlestate Games.
+## Traductions et données UNTAR
+
+Termes du wiki Escape from Tarkov (tâche, marchand, niveau de loyauté, planque, trouvé en raid, marché aux puces). Voir [glossaire](docs/translation-glossary.md). Tâches UNTAR Control saison 2 vérifiées le 2027-01-01 : [docs/untar-control.md](docs/untar-control.md). Check wiki manuel pour l'instant, hebdo/quotidien seulement si utilisateurs/saisons.
