@@ -56,7 +56,9 @@ Issues and pull requests welcome: missing task flow, hideout items, translations
 
 ## Also searched as
 
-Tarkov quest tracker · task tracker · hideout tracker · Kappa tracker · Found in Raid item tracker · raid planner · loadout planner · suivi de quêtes Tarkov · planque · objets trouvés en raid · Tarkov Quest-Tracker · Hideout-Tracker · im Raid gefunden · трекер заданий Тарков · трекер убежища · найдено в рейде
+Players usually search with the English game terms, even outside English-speaking communities: Tarkov quest tracker · EFT task tracker · hideout tracker · Kappa tracker · Collector items · FIR items · FiR checklist · Found in Raid items · quest items to keep · hideout items · raid planner · loadout planner · PMC tracker · Scav runs · wipe tracker · flea market / flea · trader loyalty / LL · barter items · keys to keep.
+
+French/German players commonly keep those same terms — FIR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav — rather than literal translations. Russian players also use the in-game Russian terms: трекер заданий Тарков · задания торговцев · трекер убежища · убежище · найдено в рейде · FiR · Коллекционер · Каппа · барахолка · ЧВК · Дикий · вайп.
 
 ## License
 
