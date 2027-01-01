@@ -14,4 +14,4 @@ Tarkov Raid Helper is a separate browser page with its own interface. An overlay
 - No automatic reading of game logs, Battlestate folders or account data
 - No login, no credentials, no input automation
 
-No third-party tool is officially authorized by Battlestate Games, so the safest design is outside the game, manual and local. Fan project by Malofixing, not affiliated with Battlestate Games.
+No third-party tool is officially authorized by Battlestate Games, so the safest design is outside the game, manual and local. Fan project by Malo, not affiliated with Battlestate Games.

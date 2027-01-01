@@ -8,7 +8,7 @@ Tarkov Raid Helper ist eine lokale Webseite zur Vorbereitung von Escape-from-Tar
 
 Die ZIP-Datei enthält eine direkt zu öffnende `index.html`. Konto und Installation sind nicht nötig; die Daten bleiben im Browser, außer bei einem JSON-Export.
 
-Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
+Fan-Projekt von **Malo**. Nicht mit Battlestate Games verbunden.
 
 Kein Install, kein Konto, kein Server. Daten bleiben im Browser, Export als JSON möglich.
 
@@ -24,4 +24,4 @@ Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector it
 
 ## Credits
 
-Originalidee, Designentscheidungen und finale Entscheidungen von **Malofixing**. Mit KI-Hilfe für Code, Doku und Übersetzungen gebaut, danach von Hand geprüft und angepasst.
+Originalidee, Designentscheidungen und finale Entscheidungen von **Malo**. Mit KI-Hilfe für Code, Doku und Übersetzungen gebaut, danach von Hand geprüft und angepasst.

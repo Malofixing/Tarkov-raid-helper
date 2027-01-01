@@ -11,7 +11,7 @@ Tarkov Raid Helper is a local web page for preparing Escape from Tarkov raids be
 
 The ZIP contains a ready-to-open `index.html`. No account or installation is required, and data remains in the browser unless exported as JSON.
 
-Fan project by **Malofixing**. Not affiliated with Battlestate Games.
+Fan project by **Malo**. Not affiliated with Battlestate Games.
 
 ## Quick start
 
@@ -61,7 +61,7 @@ FIR · quest · hideout · Kappa · Collector · flea · wipe · PMC · Scav · 
 
 ## Credits
 
-Original idea, design choices and final decisions by **Malofixing**. Built with AI assistance for code, docs and translations, then reviewed and adjusted by hand.
+Original idea, design choices and final decisions by **Malo**. Built with AI assistance for code, docs and translations, then reviewed and adjusted by hand.
 
 ## License
 

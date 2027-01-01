@@ -8,7 +8,7 @@ Tarkov Raid Helper est une page web locale destinée à préparer les raids Esca
 
 Le ZIP contient un `index.html` prêt à ouvrir. Aucun compte ni installation n’est nécessaire, et les données restent dans le navigateur sauf export en JSON.
 
-Projet fan par **Malofixing**. Non affilié à Battlestate Games.
+Projet fan par **Malo**. Non affilié à Battlestate Games.
 
 ## Démarrage
 
@@ -32,4 +32,4 @@ Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector it
 
 ## Crédits
 
-Idée originale, choix de design et décisions finales par **Malofixing**. Construit avec l’aide d’une IA pour le code, la doc et les traductions, puis relu et ajusté à la main.
+Idée originale, choix de design et décisions finales par **Malo**. Construit avec l’aide d’une IA pour le code, la doc et les traductions, puis relu et ajusté à la main.
