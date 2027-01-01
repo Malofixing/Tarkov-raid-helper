@@ -24,4 +24,4 @@ Détails et sources dans [docs/](docs/). Licence MIT, noms Escape from Tarkov à
 
 ## Recherché aussi comme
 
-Les joueurs FR utilisent surtout les termes anglais du jeu : Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys.
+Les joueurs FR utilisent surtout les termes anglais du jeu : Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys. Termes aussi cherchés : ammo chart, best ammo, armor class 2 3 4, T2 T3 T4, budget build, meta build, loot guide, quest order, hideout priority, prestige.
