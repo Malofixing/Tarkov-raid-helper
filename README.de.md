@@ -16,7 +16,7 @@ Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overla
 
 ## Auch gesucht als
 
-Spieler nutzen meist die englischen Spielbegriffe: Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys. Auch gesucht: ammo chart, best ammo, armor class 2 3 4, T2 T3 T4, budget build, meta build, loot guide, quest order, hideout priority, prestige.
+Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys. ammo chart, best ammo, armor class 2 3 4, T2 T3 T4, budget build, meta build, loot guide, quest order, hideout priority, prestige.
 
 ## Credits
 
