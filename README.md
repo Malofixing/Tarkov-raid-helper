@@ -7,70 +7,54 @@
 [![Offline friendly](https://img.shields.io/badge/offline-friendly-blue)](#quick-start)
 [![No overlay](https://img.shields.io/badge/overlay-none-lightgrey)](#safety-and-fair-play)
 
-**Escape from Tarkov quest tracker, hideout tracker and raid planner — local, no account, no overlay.**
+**Escape from Tarkov quest tracker, hideout tracker, Kappa item tracker and raid planner — local, no account, no overlay.**
 
-Plan your next raid before you press **Ready**: active quests, FIR items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist.
+Download it, open `index.html`, plan your next raid before you press **Ready**: active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist.
 
 > Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
-## Features
+## Quick start — usable today
 
-- **Quest tracker** — active, completed and next tasks by map and trader
-- **Hideout tracker** — station upgrades and missing items
-- **Item needs** — quest, hideout, barter, keys and Found in Raid items
-- **Collector / Kappa** — rare items owned vs still missing
-- **Raid planner** — map, objectives in order, extracts, risks, loadout
-- **Profiles** — PvP, PvE and seasonal modes, level and progress notes
-- **Import / export JSON** — back up or move your PMC profile
-- **4 languages** — English, Français, Deutsch, Русский
-- **Local first** — data stays in your browser unless you export it
-
-## Quick start
-
-1. **Code → Download ZIP**
+1. Click **Code → Download ZIP**
 2. Unzip anywhere on your PC
 3. Open `index.html` in your browser
-4. Pick your language, fill your profile, plan your raid
-5. Export JSON to back up your progress
+4. Pick English, Français, Deutsch or Русский
+5. Fill your PMC profile, tick tasks/hideout/Kappa items, build your raid plan
+6. Export JSON to back up or share your progress
 
-No install, no account, no server.
+No install, no account, no server. Your data stays in your browser unless you export it.
 
-## Screenshot / demo
+## Features
 
-Open `index.html` locally for the live demo. Screenshots welcome in Issues/Discussions from real use — second screen, laptop or phone next to your PC.
+- **Quest tracker** — UNTAR Control season tasks, active/completed progress
+- **Hideout tracker** — stations and upgrades to plan
+- **Item needs** — quest, hideout, barter, keys and Found in Raid items
+- **Collector / Kappa** — rare items owned vs still missing
+- **Raid planner** — map, goal, loadout, needs, copyable raid plan
+- **Profiles** — PvP, PvE and UNTAR season, level and notes
+- **Import / export JSON** — back up or move your PMC profile
+- **4 languages** — wording follows Escape from Tarkov Wiki terms; see [translation glossary](docs/translation-glossary.md)
 
 ## Safety and fair play
 
-Deliberately **not** a cheat tool:
+Deliberately **not** a cheat tool: no overlay, no memory reading, no injection, no radar/ESP, no automatic reading of game logs or Battlestate folders, no login. Progress is manual or imported from a JSON file you choose.
 
-- No overlay on top of Escape from Tarkov
-- No memory reading, injection, hooks, radar, ESP or hidden info
-- No automatic reading of game logs, launcher files or Battlestate folders
-- No Battlestate login or credentials
+## Data and updates
 
-Progress is manual or imported from a JSON file you choose.
+UNTAR Control Season 2 tasks checked 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Manual wiki check for now, weekly/daily only if users or seasons need it: [docs/weekly-wiki-check.md](docs/weekly-wiki-check.md). Repository description/topics prepared in [docs/github-settings.md](docs/github-settings.md).
 
 ## Roadmap
 
-- [ ] tarkov.dev data with source + update date (quests, hideout, items, ammo)
-- [ ] Map checklists: Customs, Woods, Shoreline, Reserve, Lighthouse, Streets, Ground Zero
-- [ ] Kappa / Collector checklist presets
-- [ ] Squad checklist sharing via exported JSON
-- [ ] More languages and wording fixes from players
+- tarkov.dev data with source + update date
+- Map checklists and extract notes
+- Full Kappa / Collector presets
+- Squad checklist sharing via exported JSON
+- Screenshots and GitHub Pages demo
 
 ## Contributing
 
-Issues and pull requests welcome: missing quest flow, hideout items, translations, raid checklists, UI fixes. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Fork it, improve it for your squad or Discord, keep the MIT copyright notice, credit/link back appreciated.
-
-## Topics
-
-`escape-from-tarkov` `eft` `eft-tool` `tarkov` `quest-tracker` `hideout-tracker` `item-tracker` `raid-planner` `kappa` `offline` `webapp`
+Issues and pull requests welcome: missing task flow, hideout items, translations, raid checklists, UI fixes. See [CONTRIBUTING.md](CONTRIBUTING.md). Fork it, improve it for your squad or Discord, keep the MIT copyright notice, credit/link back appreciated.
 
 ## License
 
 MIT. Escape from Tarkov names belong to Battlestate Games.
-## Translations & UNTAR data
-
-Wording follows Escape from Tarkov Wiki terms (task, trader, Loyalty Level, hideout, Found in raid, flea market, PMC/Scav). See [translation glossary](docs/translation-glossary.md). UNTAR Control Season 2 tasks checked 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Manual wiki check for now, weekly/daily only if users/seasons need it: [docs/weekly-wiki-check.md](docs/weekly-wiki-check.md).
