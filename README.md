@@ -61,6 +61,10 @@ Players usually search with the English game terms, even outside English-speakin
 
 French/German players commonly keep those same terms — FIR, quest, hideout, Kappa, Collector, flea, wipe, PMC, Scav — rather than literal translations. Russian players also use the in-game Russian terms: трекер заданий Тарков · задания торговцев · трекер убежища · убежище · найдено в рейде · FiR · Коллекционер · Каппа · барахолка · ЧВК · Дикий · вайп · таблица патронов · лучшие патроны · броня класс 2 3 4 · пробитие · тир лист · сборка оружия · бюджетная сборка · лут · заработок · порядок квестов · приоритет убежища · спавн босса · выходы · престиж.
 
+## Credits
+
+Original idea, design choices and final decisions by **Malofixing**. Built with AI assistance for code, docs and translations, then reviewed and adjusted by hand.
+
 ## License
 
 MIT. Escape from Tarkov names belong to Battlestate Games.
