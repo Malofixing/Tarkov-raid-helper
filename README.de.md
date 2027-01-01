@@ -34,3 +34,6 @@ MIT für den Code in diesem Repository. Escape from Tarkov und Spielnamen gehör
 ## Übersetzungen & UNTAR-Daten
 
 Begriffe nach Escape from Tarkov Wiki (Aufgabe, Händler, Treuestufe, Hideout, Im Raid gefunden, Flohmarkt). Siehe [Glossar](docs/translation-glossary.md). UNTAR Control Season 2 geprüft 2027-01-01: [docs/untar-control.md](docs/untar-control.md). Wiki-Check vorerst manuell, wöchentlich/täglich nur bei Nutzern/Saisons.
+## Suchbegriffe
+
+Escape from Tarkov Quest-Tracker, Aufgaben-Tracker, Hideout-Tracker, Kappa- und Collector-Items, im Raid gefunden (FIR), Raid-Planer, Loadout, Schlüssel, Tauschitems, Händler, Treuestufe, Flohmarkt, PMC-Profil, Scav, UNTAR-Control-Saison, PvP, PvE, Wipe.
