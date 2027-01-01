@@ -1,15 +1,8 @@
 # Tarkov Raid Helper
 
-**English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
+Tarkov Raid Helper is a local web page for organizing your Escape from Tarkov raids before you start playing. You enter your character details — PvP, PvE or seasonal profile, level and prestige — then track your active tasks, hideout upgrades, Collector/Kappa items, keys, loadout and map objective in one place.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Runs locally](https://img.shields.io/badge/runs-locally-brightgreen)](#quick-start)
-[![No account](https://img.shields.io/badge/account-not%20required-brightgreen)](#quick-start)
-[![Current season](https://img.shields.io/badge/current%20season-UNTAR%20Control-blue)](docs/untar-control.md)
-
-**I kept selling the one FIR item I needed for the next task. This is the page I open so that stops happening.**
-
-One local checklist before you hit **Ready**: your PMC level and prestige, the tasks you're actually on, what to keep for the hideout and Collector/Kappa, the keys worth bringing, and a raid plan you can copy. Download the ZIP, open `index.html`, done — no account, no install, and it works the same after a wipe or when a new season drops.
+Download the ZIP and open `index.html` in your browser. There is no account and nothing to install; your data stays in your browser unless you export it as JSON.
 
 Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
