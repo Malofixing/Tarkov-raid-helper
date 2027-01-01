@@ -13,6 +13,8 @@ Download it, open `index.html`, plan your next raid before you press **Ready**: 
 
 > Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
+![Tarkov Raid Helper interface preview](assets/preview.svg)
+
 ## Quick start — usable today
 
 1. Click **Code → Download ZIP**
