@@ -21,3 +21,7 @@ Aucune installation, aucun compte, aucun serveur. Données locales navigateur.
 C’est une page navigateur séparée, avec sa propre interface. Pas un overlay affiché par-dessus Tarkov, pas un outil de triche : pas de lecture mémoire, pas d’injection, pas de radar/ESP, pas de lecture automatique des logs ou dossiers Battlestate, pas de connexion. Saisie manuelle ou import JSON choisi.
 
 Détails et sources dans [docs/](docs/). Licence MIT, noms Escape from Tarkov à Battlestate Games.
+
+## Recherché aussi comme
+
+Les joueurs FR utilisent surtout les termes anglais du jeu : Tarkov quest tracker, task tracker, hideout tracker, Kappa tracker, Collector items, FIR / FiR items, Found in Raid, quest items to keep, hideout items, raid planner, loadout planner, PMC, Scav, wipe, flea market, trader loyalty / LL, barter, keys. Pas de traduction littérale type « objets trouvés en raid » comme terme principal.
