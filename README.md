@@ -19,7 +19,7 @@ Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 2. Unzip anywhere on your PC
 3. Open `index.html` in your browser
 4. Pick English, Français, Deutsch or Русский
-5. Fill your PMC profile, tick tasks / hideout / Kappa items, build your raid plan
+5. Fill your PMC profile (level + prestige), tick tasks / hideout / Kappa items, build your raid plan
 6. Export JSON to back up or share your progress
 
 No install, no account, no server. Your data stays in your browser unless you export it.
@@ -31,7 +31,7 @@ No install, no account, no server. Your data stays in your browser unless you ex
 - **Items** — quest, hideout, barter, keys and Found in Raid items to keep
 - **Collector / Kappa** — rare items owned vs still missing
 - **Raid plan** — map, goal, loadout, needs, copyable checklist
-- **Profiles** — PvP, PvE and seasonal modes, level and notes
+- **Profiles** — PvP, PvE and seasonal modes, level, prestige (P1–P6, next to level) and notes
 - **Armor & ammo tiers** — T2/T3/T4 planning snapshot, penetration rule of thumb, examples to verify per patch: [docs/ammo-armor-tiers.md](docs/ammo-armor-tiers.md)
 - **Import / export JSON** — back up or move your PMC profile
 
@@ -41,15 +41,13 @@ This is a separate browser page with its own interface. It is not an in-game ove
 
 ## Data
 
-Seasonal data is checked against the wiki and patch notes when a new season or event lands. Current season: **UNTAR Control** (checked 2027-01-01). Details, sources and update notes live in [docs/](docs/), so this page stays short: [current season](docs/untar-control.md) · [translation glossary](docs/translation-glossary.md) · [update check](docs/weekly-wiki-check.md)
+Seasonal data is checked against the wiki and patch notes when a new season or event lands. Current season: **UNTAR Control** (checked 2027-01-01). Details, sources and update notes live in [docs/](docs/), so this page stays short: [current season](docs/untar-control.md) · [armor & ammo tiers](docs/ammo-armor-tiers.md) · [translation glossary](docs/translation-glossary.md) · [safety](docs/SAFETY.md) · [roadmap](docs/ROADMAP.md) · [update check](docs/weekly-wiki-check.md). Docs last reviewed 2027-01-01.
 
 ## Roadmap
 
-- tarkov.dev data with source + update date
-- Map checklists and extract notes
-- Full Kappa / Collector presets
-- Squad checklist sharing via exported JSON
-- Real screenshots and GitHub Pages demo
+Done: local EN/FR/DE/RU tracker, PMC level + prestige, tasks, hideout, Collector/Kappa, raid plan, JSON import/export, current-season data.
+
+Next: tarkov.dev data with source + update date, map checklists and extract notes, full Kappa / Collector presets, squad checklist sharing via exported JSON, real screenshots and GitHub Pages demo. Full list: [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Contributing
 

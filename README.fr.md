@@ -6,13 +6,13 @@
 
 **Savoir quoi emmener, quoi garder, et pourquoi tu pars en raid — avant de lancer.**
 
-Télécharge le ZIP, ouvre `index.html`, et tu as l’interface complète dans ton navigateur : profil PMC, tâches actives, objets trouvés en raid à garder, planque, Collector/Kappa, clés, équipement et objectif de carte avant **Ready**. Pensé pour les wipes et les saisons/événements au global, chaque nouvelle saison s’ajoute sans changer ta façon de préparer.
+Télécharge le ZIP, ouvre `index.html`, et tu as l’interface complète dans ton navigateur : profil PMC (niveau + prestige P1–P6), tâches actives, objets trouvés en raid à garder, planque, Collector/Kappa, clés, équipement et objectif de carte avant **Ready**. Pensé pour les wipes et les saisons/événements au global, chaque nouvelle saison s’ajoute sans changer ta façon de préparer.
 
 Projet fan par **Malofixing**. Non affilié à Battlestate Games.
 
 ## Démarrage
 
-Code → Download ZIP, dézippe, ouvre `index.html`, choisis la langue, remplis ton profil PMC, coche tâches/planque/Kappa, génère ton plan de raid, exporte en JSON.
+Code → Download ZIP, dézippe, ouvre `index.html`, choisis la langue, remplis ton profil PMC (niveau + prestige), coche tâches/planque/Kappa, génère ton plan de raid, exporte en JSON.
 
 Aucune installation, aucun compte, aucun serveur. Données locales navigateur.
 
@@ -20,7 +20,11 @@ Aucune installation, aucun compte, aucun serveur. Données locales navigateur.
 
 C’est une page navigateur séparée, avec sa propre interface. Pas un overlay affiché par-dessus Tarkov, pas un outil de triche : pas de lecture mémoire, pas d’injection, pas de radar/ESP, pas de lecture automatique des logs ou dossiers Battlestate, pas de connexion. Saisie manuelle ou import JSON choisi.
 
-Détails et sources dans [docs/](docs/). Licence MIT, noms Escape from Tarkov à Battlestate Games.
+## Ce que ça suit
+
+Tâches, planque, objets FIR / quête / troc / clés, Collector/Kappa, plan de raid, profils PvP/PvE/saison, niveau et prestige, import/export JSON. Saisons au global : la saison actuelle est un badge et une page de données, pas le centre de l’outil.
+
+Détails et sources dans [docs/](docs/) : [saison actuelle](docs/untar-control.md) · [armures/balles](docs/ammo-armor-tiers.md) · [roadmap](docs/ROADMAP.md). Doc relue le 2027-01-01. Licence MIT, noms Escape from Tarkov à Battlestate Games.
 
 ## Recherché aussi comme
 

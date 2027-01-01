@@ -6,13 +6,17 @@
 
 **Wissen, was du mitnimmst, was du behältst und warum du in den Raid gehst — bevor er startet.**
 
-ZIP herunterladen, `index.html` öffnen, und du hast die komplette Oberfläche im Browser: PMC-Profil, aktive Aufgaben, im Raid gefundene Items, Hideout, Collector/Kappa, Schlüssel, Ausrüstung und Kartenziele vor **Ready**. Für Wipes und Seasons/Events allgemein gebaut, jede neue Season lässt sich ergänzen.
+ZIP herunterladen, `index.html` öffnen, und du hast die komplette Oberfläche im Browser: PMC-Profil (Level + Prestige P1–P6), aktive Aufgaben, im Raid gefundene Items, Hideout, Collector/Kappa, Schlüssel, Ausrüstung und Kartenziele vor **Ready**. Für Wipes und Seasons/Events allgemein gebaut, jede neue Season lässt sich ergänzen.
 
 Fan-Projekt von **Malofixing**. Nicht mit Battlestate Games verbunden.
 
 Kein Install, kein Konto, kein Server. Daten bleiben im Browser, Export als JSON möglich.
 
-Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overlay über Tarkov, kein Cheat: kein Speicherlesen, keine Injektion, kein Radar/ESP, kein automatisches Lesen von Logs oder Battlestate-Ordnern. Details in [docs/](docs/). MIT-Lizenz.
+Das ist eine separate Browser-Seite mit eigener Oberfläche. Kein In-Game-Overlay über Tarkov, kein Cheat: kein Speicherlesen, keine Injektion, kein Radar/ESP, kein automatisches Lesen von Logs oder Battlestate-Ordnern. ## Was es trackt
+
+Aufgaben, Hideout, FIR-/Quest-/Barter-Items und Schlüssel, Collector/Kappa, Raid-Plan, PvP-/PvE-/Season-Profile, Level und Prestige, JSON-Import/Export. Seasons allgemein: die aktuelle Season ist Badge und Datenseite, nicht der Mittelpunkt.
+
+Details in [docs/](docs/): [aktuelle Season](docs/untar-control.md) · [Rüstung/Munition](docs/ammo-armor-tiers.md) · [Roadmap](docs/ROADMAP.md). Doku geprüft 2027-01-01. MIT-Lizenz.
 
 ## Auch gesucht als
 

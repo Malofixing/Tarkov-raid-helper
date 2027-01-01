@@ -7,4 +7,5 @@ labels: bug
 **What you expected**
 **Steps to reproduce**
 **Browser / device**
-**Profile mode (PvP/PvE/seasonal)**
+**Language (EN/FR/DE/RU)**
+**Profile mode (PvP/PvE/seasonal), level and prestige if relevant**

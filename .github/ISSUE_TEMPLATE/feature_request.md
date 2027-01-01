@@ -1,9 +1,9 @@
 ---
 name: Feature request
-about: Quest, hideout, item, Kappa or raid-planning idea
+about: Quest, hideout, item, Kappa, prestige, season or raid-planning idea
 labels: enhancement
 ---
 **Player problem**
 **Proposed feature**
-**Map / trader / quest if relevant**
+**Map / trader / quest / season if relevant**
 **Source + date for game data**

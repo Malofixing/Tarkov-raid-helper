@@ -1,4 +1,6 @@
-# UNTAR Control — Season 2 tasks
+# UNTAR Control — current season
+
+Last reviewed: 2027-01-01. This page is the current-season data page. The tool itself is built for wipes and seasonal events in general; when the season changes, this page is replaced and the tracker keeps working the same way.
 
 PvP Season only, Peacekeeper line marked `[UNTAR Control]`, Skier side task. Season ends 2027-06-30 per wiki/guides. Checked 2027-01-01, patch 1.4.0.1.
 

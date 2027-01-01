@@ -1,6 +1,6 @@
 # Armor & ammo tiers — T2 / T3 / T4 quick reference
 
-Checked 2027-01-01 against public ammo charts. Ammo and armor values change with patches, so treat this as a planning snapshot, not live game data. Verify in game / wiki before a high-value raid.
+Last reviewed 2027-01-01. Checked 2027-01-01 against public ammo charts. Ammo and armor values change with patches, so treat this as a planning snapshot, not live game data. Verify in game / wiki before a high-value raid.
 
 Players search this as: Tarkov ammo chart, best ammo, ammo tier list, penetration chart, armor class, class 2 / class 3 / class 4 armor, T2 T3 T4, budget build, meta build, weapon build, recoil / ergo, loot guide, money guide, quest order, hideout priority, boss spawn, extract guide.
 
@@ -17,4 +17,4 @@ Penetration is not a guarantee: plate durability, hit location, distance, fragme
 
 ## Planning use in this tool
 
-Write your armor class, ammo and top-loaded magazine plan in **Loadout**, and FIR / barter / hideout / Kappa needs in **Item needs**. Example: `Class 4 rig · M855A1 top 15 · M855 bottom · spare mag PS`.
+Write your armor class, ammo and top-loaded magazine plan in **Loadout**, and FIR / barter / hideout / Kappa needs in **Item needs**. Level and prestige in your PMC profile set the context: early wipe, mid-wipe, or prestige run. Example: `Class 4 rig · M855A1 top 15 · M855 bottom · spare mag PS`.
