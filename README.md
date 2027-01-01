@@ -5,10 +5,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Runs locally](https://img.shields.io/badge/runs-locally-brightgreen)](#quick-start)
 [![No account](https://img.shields.io/badge/account-not%20required-brightgreen)](#quick-start)
+[![Current season](https://img.shields.io/badge/current%20season-UNTAR%20Control-blue)](docs/untar-control.md)
 
 **Know what to bring, what to keep, and why you are going in — before the raid starts.**
 
-Download it, open `index.html`, and you get the full interface in your browser: PMC profile, active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist before you hit **Ready**.
+Download it, open `index.html`, and you get the full interface in your browser: PMC profile, active tasks, Found in Raid items to keep, hideout upgrades, Collector/Kappa items, keys, loadout and map objectives in one checklist before you hit **Ready**. Built for regular wipes and seasonal events alike, so each new season can be added without changing how you plan.
 
 Fan project by **Malofixing**. Not affiliated with Battlestate Games.
 
@@ -25,12 +26,12 @@ No install, no account, no server. Your data stays in your browser unless you ex
 
 ## What it tracks
 
-- **Tasks** — active/completed progress, including UNTAR Control season tasks
+- **Tasks** — active/completed progress, including seasonal event tasks
 - **Hideout** — stations and upgrades to plan
 - **Items** — quest, hideout, barter, keys and Found in Raid items to keep
 - **Collector / Kappa** — rare items owned vs still missing
 - **Raid plan** — map, goal, loadout, needs, copyable checklist
-- **Profiles** — PvP, PvE and UNTAR season, level and notes
+- **Profiles** — PvP, PvE and seasonal modes, level and notes
 - **Import / export JSON** — back up or move your PMC profile
 
 ## Safety
@@ -39,7 +40,7 @@ This is a separate browser page with its own interface. It is not an in-game ove
 
 ## Data
 
-UNTAR Control tasks checked 2027-01-01. Details, sources and update notes live in [docs/](docs/), so this page stays short: [UNTAR Control](docs/untar-control.md) · [translation glossary](docs/translation-glossary.md) · [update check](docs/weekly-wiki-check.md)
+Seasonal data is checked against the wiki and patch notes when a new season or event lands. Current season: **UNTAR Control** (checked 2027-01-01). Details, sources and update notes live in [docs/](docs/), so this page stays short: [current season](docs/untar-control.md) · [translation glossary](docs/translation-glossary.md) · [update check](docs/weekly-wiki-check.md)
 
 ## Roadmap
 
